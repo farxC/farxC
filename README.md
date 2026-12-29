@@ -12,11 +12,3 @@
 
 
 ---
-
-## 📫 Contact Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/rafaelornunes/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="40" alt="LinkedIn Logo" />
-  </a>
-</p>
